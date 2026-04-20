@@ -1,14 +1,14 @@
-# Deskgram 2 神经聊天
+﻿# Deskgram 2 神经聊天
 
 神经聊天是 Deskgram 2 中用于 Telegram 群聊和聊天场景的 AI 回复模块。它帮助你根据触发词、条件和上下文自动回应讨论，而不是靠人工持续盯着聊天流。
 
-[Deskgram 2 中文总览](https://github.com/Deskgram-2/deskgram-2-telegram-automation-zh) | [官网](https://deskgram2.com/) | [Telegram Bot](https://t.me/DG2welcomebot) | [Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting)
+[Deskgram 2 中文总览](https://github.com/Deskgram-2/deskgram-2-telegram-automation-zh) | [官网](https://deskgram2.com/) | [Telegram Bot](https://t.me/DG2welcomebot) | [Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting&lang=cn)
 
 ## 交互式 Web Preview
 
-[![Interactive Demo](https://img.shields.io/badge/DEMO-Try_in_Browser-brightgreen?style=for-the-badge&logo=google-chrome)](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting)
+[![Interactive Demo](https://img.shields.io/badge/DEMO-Try_in_Browser-brightgreen?style=for-the-badge&logo=google-chrome)](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting&lang=cn)
 
-在浏览器中体验这个模块: [打开 Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting)
+在浏览器中体验这个模块: [打开 Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting&lang=cn)
 
 如果你想先判断触发逻辑和 AI 回复区块是否符合当前场景，可以先打开 web preview，在浏览器里看清聊天路线，再决定是否继续安装和部署。
 
@@ -115,4 +115,5 @@
 
 - [Deskgram 2 官网](https://deskgram2.com/)
 - [Deskgram 2 Telegram Bot](https://t.me/DG2welcomebot)
-- [打开神经聊天 Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting)
+- [打开神经聊天 Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Ffunctions%2Fneurochatting&lang=cn)
+
