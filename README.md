@@ -12,6 +12,24 @@
 
 如果你想先判断触发逻辑和 AI 回复区块是否符合当前场景，可以先打开 web preview，在浏览器里看清聊天路线，再决定是否继续安装和部署。
 
+## 界面重点
+
+### 主工作区
+
+![神经聊天主界面](assets/screenshots/neuro-chatting__main__zh.png)
+
+### 触发器
+
+![触发器](assets/screenshots/neuro-chatting__triggers__zh.png)
+
+### AI 设置
+
+![AI 设置](assets/screenshots/neuro-chatting__ai-settings__zh.png)
+
+### 自动回复层
+
+![自动回复层](assets/screenshots/neuro-chatting__autoresponder__zh.png)
+
 ## 模块简介
 
 | 参数 | 内容 |
